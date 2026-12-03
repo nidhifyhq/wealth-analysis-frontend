@@ -94,6 +94,9 @@ export default function EPFUploadModal({ isOpen, onClose, onUploadSuccess }) {
   };
 
   const handleUpload = async () => {
+    setUploadError("EPF passbook upload is currently restricted. Please try again later.");
+    return;
+    
     if (!selectedFile) {
       setUploadError("Please select a PDF file first");
       return;
